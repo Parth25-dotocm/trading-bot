@@ -1,0 +1,10 @@
+2026-04-22 19:45:38,980 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-22 19:45:40,388 - INFO - Order response: {}
+2026-04-22 19:46:02,866 - INFO - Placing order: BTCUSDT BUY LIMIT 0.001 30000.0
+2026-04-22 19:46:04,204 - INFO - Order response: {}
+2026-04-22 19:49:40,952 - INFO - Placing order: BTCUSDT BUY MARKET 0.001 None
+2026-04-22 19:49:41,705 - INFO - Order response: {'orderId': 13061610835, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ44d0d06d6310c2d39c76bc', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776867581178}
+2026-04-22 19:49:56,063 - INFO - Placing order: BTCUSDT BUY LIMIT 0.001 30000.0
+2026-04-22 19:49:56,735 - ERROR - Error placing order: APIError(code=-4164): Order's notional must be no smaller than 50 (unless you choose reduce only).
+2026-04-22 19:51:38,983 - INFO - Placing order: BTCUSDT BUY LIMIT 0.001 65000.0
+2026-04-22 19:51:39,730 - INFO - Order response: {'orderId': 13061616393, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ7dd14f12f7e5385c5b9c7f', 'price': '65000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776867699234}
